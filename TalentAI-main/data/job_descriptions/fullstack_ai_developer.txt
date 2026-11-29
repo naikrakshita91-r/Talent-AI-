@@ -1,0 +1,15 @@
+Full-Stack AI Application Developer
+
+About the Role
+Build scalable web applications integrating Python ML microservices with modern React and Node.js frontends.
+
+Required Skills and Qualifications
+- At least 2 years of experience in full-stack software development.
+- Proficiency in JavaScript, TypeScript, React, Node.js, HTML, and CSS.
+- Backend API development with Python, Flask or FastAPI, and SQL or MongoDB.
+- Working knowledge of Machine Learning, Scikit-learn, REST API design, and Git.
+- Bachelor's degree in Computer Science or Software Engineering.
+
+Preferred Skills
+- Experience with Docker, Tailwind CSS, PostgreSQL, and AWS.
+- Exposure to Next.js and CI/CD workflows.

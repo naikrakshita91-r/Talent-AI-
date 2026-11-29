@@ -1,0 +1,17 @@
+Machine Learning Engineer
+
+About the Role
+We are hiring a Machine Learning Engineer to design, train, and deploy production NLP and predictive modeling pipelines for enterprise analytics.
+
+Required Skills and Qualifications
+- Minimum 2+ years of hands-on experience building production Machine Learning and NLP systems.
+- Strong proficiency in Python, Scikit-learn, PyTorch, or TensorFlow.
+- Solid foundation in Natural Language Processing, text vectorization, feature engineering, and Deep Learning.
+- Hands-on experience with Pandas, NumPy, and SQL databases (PostgreSQL or MySQL).
+- Proficiency with Git and REST API deployment using Flask or FastAPI.
+- Bachelor's or Master's degree in Computer Science, Data Science, or Artificial Intelligence.
+
+Preferred Skills
+- Experience with Docker, AWS, MLflow, and spaCy or NLTK.
+- Familiarity with Matplotlib, Plotly, and MLOps pipelines.
+- Strong analytical thinking and teamwork skills.

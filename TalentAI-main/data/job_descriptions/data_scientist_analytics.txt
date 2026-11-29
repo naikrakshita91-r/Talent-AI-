@@ -1,0 +1,15 @@
+Data Scientist
+
+About the Role
+Analyze large operational datasets, build statistical models, and deliver executive dashboards for business stakeholders.
+
+Required Skills and Qualifications
+- Minimum 2 years of experience in Data Science or Business Analytics.
+- Advanced proficiency in Python, SQL, Pandas, NumPy, and Statistics.
+- Experience creating visual reports with Matplotlib, Power BI, or Tableau.
+- Practical knowledge of Machine Learning, Scikit-learn, and Feature Engineering.
+- Bachelor's degree in Statistics, Mathematics, Data Science, or Computer Science.
+
+Preferred Skills
+- Experience with PostgreSQL, MySQL, Apache Spark, and Plotly.
+- Strong communication and presentation skills.

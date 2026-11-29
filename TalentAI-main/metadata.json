@@ -1,0 +1,6 @@
+{
+  "name": "TalentAI – Intelligent Recruitment System",
+  "description": "AI-Powered Resume Shortlisting System featuring PDF/DOCX parsing, NLP text preprocessing, TF-IDF cosine similarity, weighted skill matching, explainable candidate rankings, evaluation metrics, and SQLite persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
